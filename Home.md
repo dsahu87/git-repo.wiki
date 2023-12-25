@@ -1,4 +1,4 @@
-''' python
+'''python
 git clone https://github.com/dsahu87/git-repo.git
 ls
 cd git-repo/
@@ -6,6 +6,7 @@ git branch
 git branch -a # to check the present branch position out of all branches 
 git checkout master # switch branch to master
 vi main.txt # Edit main text file in vi mode
+
 '''
 
 ## Now we want to send the changed file in git repo
