@@ -25,8 +25,8 @@ git remote set-url origin git@github.com:dsahu87/git-repo.git
 git push origin master
 
 ```
-# switch to other branch, e.g. develop
 
+# switch to other branch, e.g. develop
 ```unix
 git checkout develop
 ls # see the files in this branch
