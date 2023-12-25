@@ -20,10 +20,12 @@ git push origin master
 ```
 
 # If any authentication issue arise from the above command:
-
+```unix
 git remote set-url origin git@github.com:dsahu87/git-repo.git
 git push origin master
 
+```
+```unix
 # switch to other branch, e.g. develop
 git checkout develop
 ls # see the files in this branch
@@ -32,4 +34,4 @@ git add .
 git commit -m "change dev"
 git push origin develop
 
-
+```
