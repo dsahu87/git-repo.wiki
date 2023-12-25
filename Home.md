@@ -1,4 +1,4 @@
-```python
+```
 
 git clone https://github.com/dsahu87/git-repo.git
 ls
@@ -20,14 +20,14 @@ git push origin master
 ```
 
 # If any authentication issue arise from the above command:
-```unix
+```
 git remote set-url origin git@github.com:dsahu87/git-repo.git
 git push origin master
 
 ```
 
 # switch to other branch, e.g. develop
-```unix
+```
 git checkout develop
 ls # see the files in this branch
 vi dev.txt # modify dev.txt file
