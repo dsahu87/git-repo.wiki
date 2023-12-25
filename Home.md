@@ -11,11 +11,13 @@ vi main.txt # Edit main text file in vi mode
 ```
 
 ## Now we want to send the changed file in git repo
-
+```unix
 git init # starting git on the current directory
 git add . # Adding all files
 git commit -m "updating the main.txt file" 
 git push origin master
+
+```
 
 # If any authentication issue arise from the above command:
 
