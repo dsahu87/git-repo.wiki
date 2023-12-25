@@ -1,4 +1,4 @@
-'''Unix
+''' bash
 git clone https://github.com/dsahu87/git-repo.git
 ls
 cd git-repo/
