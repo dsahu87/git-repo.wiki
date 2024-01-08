@@ -17,6 +17,23 @@ sudo yum install -y docker
 ```
 ### Kubernetes: Amazon EKS
 kubectl installation:
+```
+curl -O https://s3.us-west-2.amazonaws.com/amazon-eks/1.28.3/2023-11-14/bin/linux/amd64/kubectl
+```
+Apply execute permissions to the binary:
+```
+chmod +x ./kubectl
+```
+Copy the binary to a folder in your PATH:
+```
+mkdir -p $HOME/bin && cp ./kubectl $HOME/bin/kubectl && export PATH=$HOME/bin:$PATH
+```
+
+
+Check the installed kubectl version:
+```
+kubectl version --client
+```
 
 eksctl installation:
 ```
