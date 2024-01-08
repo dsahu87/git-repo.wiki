@@ -33,5 +33,5 @@ git remote set-url origin git@github.com:dsahu87/git-repo.git
 ```
 To create a new branch:
 ```
-git branch new branch
+git branch new-branch-name
 ```
