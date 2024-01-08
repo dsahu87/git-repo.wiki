@@ -2,11 +2,6 @@ Clone a existing git repository e.g. "git-repo" in local machine:
 ```
 git clone https://github.com/dsahu87/git-repo.git
 ```
-Check clone directory by the following common commands: 
-ls
-cd git-repo/
-git branch
-
 To check the present branch position out of all branches:
 ```
 git branch -a
@@ -15,11 +10,10 @@ git branch -a
 ```
 git checkout master 
 ```
-vi main.txt # Edit main text file in vi mode
-
-## Now we want to send the changed file in git repo
-
+Commit & Push a changed/edited file into git repo:
+```
 git init # starting git on the current directory
+```
 git add . # Adding all files
 git commit -m "updating the main.txt file" 
 git push origin master
