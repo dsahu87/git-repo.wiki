@@ -15,3 +15,4 @@ Amazon Linux instance:
 ```
 sudo yum install -y docker
 ```
+### Kubernetes: Amazon EKS
