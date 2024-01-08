@@ -10,3 +10,8 @@ Check the installed git version:
 ```
 git --version
 ```
+### Docker 
+Amazon Linux instance:
+```
+sudo yum install -y docker
+```
