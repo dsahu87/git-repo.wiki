@@ -30,3 +30,11 @@ Tag your instance:
 ```
 ec2 create-tags --resources i-5203422c --tags Key=xxxxxx,Value=xxxxxxx
 ```
+To list all EBS snapshots in your AWS account:
+```
+aws ec2 describe-snapshots
+```
+To list all EBS volumes in your AWS account:
+```
+aws ec2 describe-volumes
+```
