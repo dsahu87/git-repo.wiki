@@ -23,12 +23,15 @@ step-3: commit the file with a comment inside ""
 ```
 git commit -m "updating the main.txt file" 
 ```
-step-4: push all the files into master branch
+step-4: push all the files into master/main/etc branch
 ```
-git push origin master
+git push origin master/main/etc
 ```
 To avoid any authentication issue during git push:
 ```
 git remote set-url origin git@github.com:dsahu87/git-repo.git
 ```
-
+To create a new branch:
+```
+git branch new branch
+```
