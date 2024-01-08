@@ -14,3 +14,7 @@ List all active security groups:
 ```
 aws ec2 describe-security-groups
 ```
+List instances and their IDs
+```
+aws ec2 describe-instances --query 'Reservations[*].Instances[*].[InstanceId]'
+```
