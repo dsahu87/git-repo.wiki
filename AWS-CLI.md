@@ -18,3 +18,7 @@ Find out security groups associated with a specific instance (replace INSTANCE_I
 ```
 aws ec2 describe-instances --instance-ids INSTANCE_ID --query 'Reservations[*].Instances[*].SecurityGroups[*].[GroupName]'
 ```
+Launch a instance: (Replace xxxxx with proper id/number)
+```
+aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t2.micro --key-name xxxxxx --security-group-ids sg-xxxxxxx --subnet-id subnet-xxxxxx
+```
