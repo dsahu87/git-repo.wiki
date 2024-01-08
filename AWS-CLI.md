@@ -26,3 +26,7 @@ Terminate an instance:
 ```
 aws ec2 terminate-instances --instance-ids i-xxxxxxx
 ```
+Tag your instance:
+```
+ec2 create-tags --resources i-5203422c --tags Key=xxxxxx,Value=xxxxxxx
+```
