@@ -22,9 +22,9 @@ Launch a instance: (Replace xxxxx with proper id/number)
 ```
 aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t2.micro --key-name xxxxxx --security-group-ids sg-xxxxxxx --subnet-id subnet-xxxxxx
 ```
-Run/Stop/Terminate an instance:(use run-instances/stop-instances/terminate-instance)
+Start/Stop/Terminate an instance:(use start-instances/stop-instances/terminate-instance)
 ```
-aws ec2 run-instances --instance-ids i-xxxxxxx
+aws ec2 start-instances --instance-ids i-xxxxxxx
 ```
 Tag your instance:
 ```
