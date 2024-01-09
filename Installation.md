@@ -50,6 +50,30 @@ eksctl version
 ```
 ### Ansible
 
+Up to date Software packages in instance:
+```
+sudo yum update -y
+```
+Enable the Extra Packages for Enterprise Linux (EPEL) repository:
+```
+sudo yum install -y epel-release
+```
+Install Ansible:
+```
+sudo yum install -y ansible
+```
+Verify the installation:
+```
+ansible version
+```
+Configure your Ansible settings:
+```
+sudo nano /etc/ansible/hosts
+```
+Insert below in hosts file:
+[your-group]
+your-ec2-instance-ip-address
+
 ### Jenkins
 Up to date Software packages in instance:
 ```
