@@ -1,10 +1,10 @@
 ### GIT 
 on AWS Linux2:
 ```
-sudo yum update
+sudo yum update -y
 ```
 ```
-sudo yum install git
+sudo yum install git -y
 ```
 Check the installed git version:
 ```
