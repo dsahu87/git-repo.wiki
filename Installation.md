@@ -112,3 +112,4 @@ Check the status of the Jenkins service:
 ```
 sudo systemctl status jenkins
 ```
+Allow port 8080 in security group of instance to sign up Jenkins in Browser (Public IP-address:8080)
