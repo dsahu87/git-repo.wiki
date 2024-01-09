@@ -64,7 +64,7 @@ sudo yum install -y ansible
 ```
 Verify the installation:
 ```
-ansible version
+ansible --version
 ```
 Configure your Ansible settings:
 ```
