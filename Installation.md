@@ -77,7 +77,7 @@ your-ec2-instance-ip-address
 ### Jenkins
 Up to date Software packages in instance:
 ```
-sudo yum update –y
+sudo yum -y update
 ```
 Add the Jenkins repo:
 ```
