@@ -1,4 +1,7 @@
-Deployment of Kubernetes:
+Check the components of Kubernetes:
 ```
-xxx
+which kubectl
+```
+```
+which eksctl
 ```
