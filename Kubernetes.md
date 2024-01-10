@@ -7,7 +7,7 @@ which eksctl
 ```
 Create cluster with a specific name/region/node-type: (this cluster creation will take ~ 25 minutes)
 ```
-eksctl create cluster --name xxxxxxxx-cluster --region ap-south-1 --node-type t2.micro
+eksctl create cluster --name mirror333-cluster --region ap-south-1 --node-type t2.micro
 ```
 Check number of nodes/pods/all details of created cluster:
 ```
@@ -21,5 +21,5 @@ kubectl get all
 ```
 Delete the cluster with a specific name/region/node-type: (this cluster deletion will take ~ 25 minutes)
 ```
-eksctl delete cluster --name xxxxxxxx-cluster --region ap-south-1
+eksctl delete cluster --name mirror333-cluster --region ap-south-1
 ```
