@@ -7,7 +7,7 @@ which eksctl
 ```
 Create cluster with a specific name/region/node-type: (this cluster creation will take ~ 25 minutes)
 ```
-eksctl create cluster --name xxxxxxxx-cluster --region ap-south-1 --node-type t2.small
+eksctl create cluster --name xxxxxxxx-cluster --region ap-south-1 --node-type t2.micro
 ```
 Check number of nodes/pods/all details of created cluster:
 ```
