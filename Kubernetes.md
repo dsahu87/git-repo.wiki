@@ -1,4 +1,4 @@
-Check the components of Kubernetes:
+Check the folder path for components of Kubernetes:
 ```
 which kubectl
 ```
