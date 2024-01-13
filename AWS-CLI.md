@@ -38,3 +38,11 @@ To list all EBS volumes in your AWS account:
 ```
 aws ec2 describe-volumes
 ```
+File transfer from Cloudshell to EC2 instance:
+1. Give permission of key file to log into the instance (keep this file in cloudshell before it)
+```
+chmod 400 ds_osaka_imported.pem
+2. Mention folder name e.g. folder-name; Mention Public-IP of ec2-instance & the path (e.g. /home/ec2-user) where to copy folder
+```
+scp -i ds_osaka_imported.pem -r folder-name ec2-user@public-IP:/home/ec2-user
+```
